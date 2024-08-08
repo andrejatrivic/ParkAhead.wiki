@@ -1,1 +1,0 @@
-Users can view parking spots and status from parking spots on an map.
